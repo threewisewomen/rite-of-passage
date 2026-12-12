@@ -1,0 +1,446 @@
+{
+ "parts": [
+  {"title": "Foundations of Reasoning", "chapters": [
+   {"id": "method", "title": "Method: Evidence, Proof and Scientific Thought",
+    "dek": "How a claim earns the right to be believed.",
+    "sections": [
+     {"id": "claims", "title": "Claims, evidence and observation", "from": ["begins:s1a", "field:stage-1", "field:s1-claim-discipline"]},
+     {"id": "proof", "title": "Proof habits", "from": ["begins:s1b", "field:s1-proof-habits", "m2:grammar.proof"]},
+     {"id": "science", "title": "Philosophy and method of science", "from": ["m2:craft.method", "exp:12-philosophy", "exp:12-method"]},
+     {"id": "models", "title": "Models and their limits", "from": ["m2:craft.models", "core:sc-modeling", "m1:02-01", "atlas:sc-8-1"]}
+    ]},
+   {"id": "logic", "title": "Logic, Sets and Order",
+    "dek": "The grammar beneath every formal statement.",
+    "sections": [
+     {"id": "logic", "title": "Logic", "from": ["field:stage-6", "field:s6-logic", "exp:01-logic", "m2:knowledge.logic", "atlas:sc-4-1"]},
+     {"id": "sets", "title": "Sets, relations and functions", "from": ["begins:s6a", "field:s6-discrete-structures", "core:sc-sets-functions", "exp:01-sets"]},
+     {"id": "order", "title": "Order, lattices and fixed points", "from": ["begins:s6b", "field:s6-order", "m2:grammar.order", "atlas:sc-1-1"]},
+     {"id": "categories", "title": "Categories and type theory", "from": ["exp:01-categories"]}
+    ]}
+  ]},
+  {"title": "Mathematical Structure", "chapters": [
+   {"id": "algebra", "title": "Algebra, Symmetry and Linear Structure",
+    "dek": "What stays the same when everything else changes.",
+    "sections": [
+     {"id": "algebra", "title": "Monoids, groups and semirings", "from": ["field:stage-9", "field:s9-algebra", "begins:s9b"]},
+     {"id": "symmetry", "title": "Symmetry and composition", "from": ["m2:grammar.symmetry"]},
+     {"id": "linear", "title": "Linear algebra", "from": ["m2:grammar.linear", "exp:02-algebra", "m1:01-01", "field:s7-linear-algebra"]}
+    ]},
+   {"id": "analysis", "title": "Analysis, Geometry and Optimisation",
+    "dek": "Change, shape and the search for the best.",
+    "sections": [
+     {"id": "change", "title": "Rates, gradients and optimisation", "from": ["m2:grammar.change", "exp:02-analysis", "atlas:sc-6-3"]},
+     {"id": "shape", "title": "Topology, manifolds and geometry", "from": ["m2:grammar.shape", "exp:02-geometry", "atlas:sc-1-3"]}
+    ]},
+   {"id": "graphs", "title": "Graphs and Networks",
+    "dek": "Relation as the universal data structure.",
+    "sections": [
+     {"id": "objects", "title": "Graph objects", "from": ["field:stage-7", "begins:s7a", "field:s7-graph-objects", "m2:grammar.graphs", "core:sc-graph-basics", "m1:01-02"]},
+     {"id": "representations", "title": "Graph representations", "from": ["field:s7-representations"]},
+     {"id": "spectral", "title": "Spectral graph theory and diffusion", "from": ["begins:s7b", "atlas:sc-1-2"]},
+     {"id": "networks", "title": "Networks and random graphs", "from": ["core:sc-networks"]}
+    ]}
+  ]},
+  {"title": "Information, Uncertainty and Knowledge", "chapters": [
+   {"id": "information", "title": "Information and Signal",
+    "dek": "Quantifying surprise, compression and the carriers of meaning.",
+    "sections": [
+     {"id": "measure", "title": "Measuring information", "from": ["m2:signal.measure", "core:sc-shannon", "core:sc-complex-info", "exp:03-info-theory", "atlas:sc-3-2"]},
+     {"id": "coding", "title": "Coding and compression", "from": ["m2:signal.coding"]},
+     {"id": "spectra", "title": "Signals and spectra", "from": ["m2:signal.spectra", "exp:10-signal"]}
+    ]},
+   {"id": "observation", "title": "Observation and Measurement",
+    "dek": "The gap between the world and what an instrument reports.",
+    "sections": [
+     {"id": "gap", "title": "World, observation and belief", "from": ["m2:observation.planes"]},
+     {"id": "measurement", "title": "What measurement is", "from": ["m2:observation.measurement", "exp:07-measurement", "m1:02-02", "atlas:sc-3-1"]},
+     {"id": "noise", "title": "Noise and the physics of sensing", "from": ["m2:observation.noise"]},
+     {"id": "recovery", "title": "What can be recovered", "from": ["m2:observation.recovery"]}
+    ]},
+   {"id": "probability", "title": "Probability and Inference",
+    "dek": "Reasoning when the answer is a distribution.",
+    "sections": [
+     {"id": "probability", "title": "Probability as structure", "from": ["m2:belief.probability", "exp:03-probability", "m1:03-01"]},
+     {"id": "processes", "title": "Aggregates and stochastic processes", "from": ["m2:belief.aggregates", "m1:03-02"]},
+     {"id": "estimation", "title": "Statistical estimation", "from": ["m2:belief.estimation", "exp:03-statistics"]},
+     {"id": "bayes", "title": "Bayesian computation", "from": ["m2:belief.computation"]},
+     {"id": "graphical", "title": "Graphical models", "from": ["m2:belief.graphical"]},
+     {"id": "tracking", "title": "Tracking a hidden state", "from": ["m2:belief.tracking", "exp:10-estimation", "core:sc-estimation", "atlas:sc-3-3", "m1:09-01"]},
+     {"id": "uncertainty", "title": "Kinds of uncertainty and calibration", "from": ["m2:belief.uncertainty", "atlas:sc-4-2", "begins:s17b"]}
+    ]},
+   {"id": "knowledge", "title": "Knowledge, Belief and Provenance",
+    "dek": "What a system may claim to know, and how it remembers why.",
+    "sections": [
+     {"id": "justification", "title": "What knowledge is", "from": ["m2:knowledge.justification", "core:sc-epistemology"]},
+     {"id": "change", "title": "Knowledge that changes", "from": ["m2:knowledge.change", "exp:05-uncertainty-knowledge", "core:sc-coherence"]},
+     {"id": "provenance", "title": "Provenance and evidence", "from": ["field:stage-17", "begins:s17a", "field:s17-provenance", "m2:knowledge.time", "m1:10-02"]},
+     {"id": "status", "title": "Epistemic status", "from": ["field:s17-epistemic-status"]},
+     {"id": "world", "title": "World assumptions and uncertainty", "from": ["field:s17-world-assumptions-and-uncertainty"]}
+    ]},
+   {"id": "representation", "title": "Knowledge Representation and Graph Query",
+    "dek": "Ontologies, graph models and the languages that ask them questions.",
+    "sections": [
+     {"id": "ontology", "title": "Ontology and semantics", "from": ["m2:knowledge.representation", "exp:05-ontology", "atlas:sc-4-3", "begins:s18a", "field:s18-semantics"]},
+     {"id": "models", "title": "Graph data models", "from": ["field:stage-18", "field:s18-graph-models", "exp:05-graphs", "m1:10-01"]},
+     {"id": "query", "title": "Query and inference", "from": ["begins:s18b", "field:s18-query-and-inference"]},
+     {"id": "inductive", "title": "Inductive methods", "from": ["field:s18-inductive-methods"]}
+    ]}
+  ]},
+  {"title": "Computation", "chapters": [
+   {"id": "computation", "title": "Computation and Its Limits",
+    "dek": "What can be computed, and at what cost.",
+    "sections": [
+     {"id": "machines", "title": "Machines and computability", "from": ["field:stage-2", "begins:s2a", "field:s2-representation-and-machines", "m2:mechanism.computability", "core:sc-turing", "exp:04-automata", "atlas:sc-5-1"]},
+     {"id": "limits", "title": "Undecidability and limits", "from": ["begins:s2b", "field:s2-limits", "core:sc-limits"]},
+     {"id": "complexity", "title": "Complexity", "from": ["m2:mechanism.complexity", "exp:04-complexity", "m1:04-01"]},
+     {"id": "automata", "title": "Automata and path languages", "from": ["begins:s9a", "field:s9-automata-and-paths"]}
+    ]},
+   {"id": "algorithms", "title": "Algorithms and Dynamic Maintenance",
+    "dek": "Designing, analysing and keeping answers current.",
+    "sections": [
+     {"id": "analysis", "title": "Analysis of algorithms", "from": ["field:stage-8", "begins:s8a", "field:s8-analysis"]},
+     {"id": "graph", "title": "Core graph algorithms", "from": ["field:s8-core-graph-algorithms"]},
+     {"id": "maintenance", "title": "Limits, approximation and maintenance", "from": ["begins:s8b", "field:s8-limits-and-maintenance"]}
+    ]},
+   {"id": "formal", "title": "Types, Specification and Verification",
+    "dek": "Programs as proofs, systems as state machines.",
+    "sections": [
+     {"id": "types", "title": "Programs as proofs", "from": ["m2:mechanism.types", "exp:04-pl", "m1:04-02"]},
+     {"id": "specification", "title": "Behavioural specification and temporal logic", "from": ["field:stage-19", "begins:s19a", "field:s19-behavioral-specification", "m2:mechanism.verification", "atlas:sc-5-2"]},
+     {"id": "tools", "title": "Specification tools", "from": ["begins:s19b", "field:s19-tools"]},
+     {"id": "reasoning", "title": "Program reasoning", "from": ["field:s19-program-reasoning"]},
+     {"id": "verified", "title": "Verified systems", "from": ["field:s19-verified-systems"]}
+    ]}
+  ]},
+  {"title": "The Machine and Its Kernel", "chapters": [
+   {"id": "digital", "title": "Bits, Logic and Computer Architecture",
+    "dek": "From a voltage to an instruction stream.",
+    "sections": [
+     {"id": "bits", "title": "Representation", "from": ["field:stage-3", "begins:s3b", "field:s3-representation"]},
+     {"id": "combinational", "title": "Combinational logic", "from": ["begins:s3a", "field:s3-combinational-logic"]},
+     {"id": "sequential", "title": "Sequential state", "from": ["field:s3-sequential-state"]},
+     {"id": "isa", "title": "Instruction-set architecture", "from": ["field:stage-4", "field:s4-instruction-set-architecture"]},
+     {"id": "micro", "title": "Microarchitecture", "from": ["begins:s4a", "field:s4-microarchitecture"]},
+     {"id": "memory", "title": "Memory hierarchy and I/O", "from": ["begins:s4b", "field:s4-memory-hierarchy-and-i-o"]}
+    ]},
+   {"id": "c", "title": "C as Machine Semantics",
+    "dek": "The language that sits one step above the hardware.",
+    "sections": [
+     {"id": "objects", "title": "Object model", "from": ["field:stage-5", "begins:s5a", "begins:s5b", "field:s5-object-model"]},
+     {"id": "translation", "title": "Translation and execution", "from": ["field:s5-translation-and-execution"]},
+     {"id": "concurrent", "title": "Concurrent C", "from": ["field:s5-concurrent-c"]}
+    ]},
+   {"id": "os", "title": "Operating Systems",
+    "dek": "Isolation, multiplexing and the illusion of a private machine.",
+    "sections": [
+     {"id": "boot", "title": "Boot and protection", "from": ["field:stage-10", "field:s10-boot-and-protection"]},
+     {"id": "execution", "title": "Execution", "from": ["begins:s10a", "field:s10-execution"]},
+     {"id": "memory", "title": "Memory", "from": ["begins:s10b", "field:s10-memory"]},
+     {"id": "io", "title": "I/O and persistence", "from": ["field:s10-i-o-and-persistence"]},
+     {"id": "architectures", "title": "Kernel architectures", "from": ["field:s10-architectures"]}
+    ]},
+   {"id": "concurrency", "title": "Concurrency and Memory Models",
+    "dek": "Many threads, one memory, and the rules that keep them honest.",
+    "sections": [
+     {"id": "failures", "title": "Failure modes", "from": ["field:stage-11", "field:s11-failure-modes", "m2:mechanism.concurrency"]},
+     {"id": "mechanisms", "title": "Synchronisation mechanisms", "from": ["begins:s11a", "field:s11-mechanisms"]},
+     {"id": "models", "title": "Memory models", "from": ["begins:s11b", "field:s11-memory-models"]},
+     {"id": "lifetime", "title": "Lifetime and reclamation", "from": ["field:s11-lifetime"]}
+    ]},
+   {"id": "linux", "title": "Linux Architecture and Kernel Internals",
+    "dek": "How one real kernel is put together.",
+    "sections": [
+     {"id": "build", "title": "Build and source", "from": ["field:stage-13", "field:s13-build-and-source"]},
+     {"id": "processes", "title": "Processes and scheduling", "from": ["field:s13-processes-and-scheduling"]},
+     {"id": "memory", "title": "Memory management", "from": ["begins:s13a", "field:s13-memory-management"]},
+     {"id": "context", "title": "Execution context", "from": ["field:s13-execution-context"]},
+     {"id": "vfs", "title": "VFS, I/O and networking", "from": ["begins:s13b", "field:s13-vfs-and-i-o"]},
+     {"id": "objects", "title": "Objects and isolation", "from": ["field:s13-objects-and-isolation"]},
+     {"id": "security", "title": "Security", "from": ["field:s13-security"]}
+    ]},
+   {"id": "kernel-dev", "title": "Kernel Development, Debugging and ABI Design",
+    "dek": "Changing a kernel without breaking the world above it.",
+    "sections": [
+     {"id": "environment", "title": "Environment and workflow", "from": ["field:stage-14", "begins:s14a", "field:s14-environment"]},
+     {"id": "drivers", "title": "Drivers", "from": ["field:s14-drivers"]},
+     {"id": "observability", "title": "Observability", "from": ["field:s14-observability"]},
+     {"id": "debugging", "title": "Debugging", "from": ["field:s14-debugging"]},
+     {"id": "dynamic", "title": "Dynamic analysis", "from": ["field:s14-dynamic-analysis"]},
+     {"id": "testing", "title": "Testing and fuzzing", "from": ["field:s14-testing-and-fuzzing"]},
+     {"id": "review", "title": "Static analysis, review and ABI", "from": ["begins:s14b", "field:s14-static-analysis-and-review"]}
+    ]},
+   {"id": "security", "title": "Security, Capabilities and Historical Systems",
+    "dek": "Authority, isolation and the systems that tried it first.",
+    "sections": [
+     {"id": "principles", "title": "Security principles", "from": ["field:stage-21", "field:s21-security-principles"]},
+     {"id": "capabilities", "title": "Capabilities", "from": ["begins:s21a", "field:s21-capabilities"]},
+     {"id": "historical", "title": "Verified and historical systems", "from": ["begins:s21b", "field:s21-historical-systems"]}
+    ]}
+  ]},
+  {"title": "Data, Time and Distribution", "chapters": [
+   {"id": "storage", "title": "Storage, Filesystems and Databases",
+    "dek": "Durable memory and the machinery of transactions.",
+    "sections": [
+     {"id": "physical", "title": "Physical organisation", "from": ["field:stage-12", "begins:s12a", "field:s12-physical-organization"]},
+     {"id": "recovery", "title": "Recovery", "from": ["field:s12-recovery"]},
+     {"id": "transactions", "title": "Transactions", "from": ["begins:s12b", "field:s12-transactions"]},
+     {"id": "query", "title": "Query execution", "from": ["field:s12-query-execution"]},
+     {"id": "databases", "title": "Databases as machines of memory", "from": ["m2:plurality.databases"]}
+    ]},
+   {"id": "time", "title": "Identity, Time and Temporal Graphs",
+    "dek": "What changed, when it was true, and when we learned it.",
+    "sections": [
+     {"id": "identity", "title": "Identity, state and events", "from": ["field:stage-15", "begins:s15a", "field:s15-core-distinctions"]},
+     {"id": "dimensions", "title": "Time dimensions and bitemporality", "from": ["begins:s15b", "field:s15-time-dimensions"]},
+     {"id": "intervals", "title": "Intervals and change", "from": ["field:s15-intervals-and-change"]},
+     {"id": "contexts", "title": "Contexts and visibility", "from": ["field:s15-contexts-and-visibility"]},
+     {"id": "temporal-models", "title": "Temporal graph models", "from": ["field:stage-16", "begins:s16a", "field:s16-models"]},
+     {"id": "temporal-paths", "title": "Temporal paths", "from": ["field:s16-temporal-paths"]},
+     {"id": "temporal-maintenance", "title": "Learning and maintenance over time", "from": ["begins:s16b", "field:s16-maintenance"]}
+    ]},
+   {"id": "distributed", "title": "Distributed Systems",
+    "dek": "Many machines, no shared clock, and still one answer.",
+    "sections": [
+     {"id": "time", "title": "Failure and time", "from": ["field:stage-23", "begins:s23a", "field:s23-failure-and-time", "m2:plurality.time"]},
+     {"id": "agreement", "title": "Agreement and consensus", "from": ["m2:plurality.agreement", "exp:11-distributed"]},
+     {"id": "consistency", "title": "Consistency", "from": ["field:s23-consistency", "m2:plurality.consistency", "atlas:sc-5-3"]},
+     {"id": "replication", "title": "Replication and coordination", "from": ["begins:s23b", "field:s23-replication-and-coordination"]}
+    ]},
+   {"id": "graph-systems", "title": "Graph-Processing Systems and Hardware",
+    "dek": "Making traversal fast on real machines.",
+    "sections": [
+     {"id": "execution", "title": "Execution models", "from": ["field:stage-22", "begins:s22a", "field:s22-execution-models"]},
+     {"id": "systems", "title": "Systems", "from": ["field:s22-systems"]},
+     {"id": "hardware", "title": "Hardware", "from": ["begins:s22b", "field:s22-hardware"]}
+    ]}
+  ]},
+  {"title": "The World: Dynamics, Physics, Control and Cause", "chapters": [
+   {"id": "dynamics", "title": "Dynamical Systems",
+    "dek": "State, trajectory and the shape of long-run behaviour.",
+    "sections": [
+     {"id": "state", "title": "State and state space", "from": ["m2:world.state", "core:sc-state-spaces", "m1:05-01"]},
+     {"id": "dynamics", "title": "Stability, bifurcation and chaos", "from": ["m2:world.dynamics", "exp:06-dynamical", "atlas:sc-2-1"]},
+     {"id": "hybrid", "title": "Hybrid systems", "from": ["core:sc-hybrid"]},
+     {"id": "emergence", "title": "Emergence and complex systems", "from": ["m2:life.emergence", "exp:06-complex"]}
+    ]},
+   {"id": "physics", "title": "Physics and Physical Reality",
+    "dek": "Law, symmetry, entropy and the physical cost of information.",
+    "sections": [
+     {"id": "law", "title": "Law, symmetry and conservation", "from": ["m2:world.law", "exp:07-mechanics"]},
+     {"id": "statmech", "title": "Entropy and statistical mechanics", "from": ["m2:world.statmech", "exp:07-thermo", "atlas:sc-2-2", "m1:06-01"]},
+     {"id": "information", "title": "Information is physical", "from": ["m2:world.physical-info", "m1:06-02"]}
+    ]},
+   {"id": "control", "title": "Control, Decision and Digital Twins",
+    "dek": "Acting on a world that is only partly seen.",
+    "sections": [
+     {"id": "cybernetics", "title": "Feedback and cybernetics", "from": ["m2:action.cybernetics"]},
+     {"id": "control", "title": "Control theory", "from": ["field:stage-20", "begins:s20b", "field:s20-dynamics-and-control", "m2:action.control", "exp:06-control", "m1:05-02", "atlas:sc-2-3"]},
+     {"id": "decision", "title": "Deciding under uncertainty", "from": ["m2:action.decision", "atlas:sc-6-2", "exp:11-decision"]},
+     {"id": "pomdp", "title": "Acting when the world is hidden", "from": ["m2:action.pomdp"]},
+     {"id": "games", "title": "Games, mechanisms and collective judgment", "from": ["exp:11-game", "m2:plurality.collective"]},
+     {"id": "twin", "title": "Digital twin boundary", "from": ["field:s20-digitaltwin-boundary"]}
+    ]},
+   {"id": "causality", "title": "Causality and Intervention",
+    "dek": "From correlation to the counterfactual.",
+    "sections": [
+     {"id": "correlation", "title": "Correlation and its discontents", "from": ["m2:cause.correlation"]},
+     {"id": "structural", "title": "The structural theory", "from": ["begins:s20a", "field:s20-causality", "m2:cause.structural", "core:sc-scm", "core:sc-identifiability", "atlas:sc-6-1", "m1:08-01"]},
+     {"id": "languages", "title": "Other languages of cause", "from": ["m2:cause.languages"]},
+     {"id": "discovery", "title": "Discovering causal structure", "from": ["m2:cause.discovery"]}
+    ]}
+  ]},
+  {"title": "Life, Mind and Learning", "chapters": [
+   {"id": "learning", "title": "Machine Learning",
+    "dek": "Machines that generalise, and the geometry of what they learn.",
+    "sections": [
+     {"id": "theory", "title": "Theory of generalisation", "from": ["m2:learning.theory", "exp:09-theory", "m1:08-02"]},
+     {"id": "networks", "title": "Neural networks from the mechanism up", "from": ["m2:learning.networks", "exp:09-deep"]},
+     {"id": "geometric", "title": "Representation and geometric deep learning", "from": ["m2:learning.geometric", "exp:09-representation", "atlas:sc-7-3"]}
+    ]},
+   {"id": "life", "title": "Life, Brains and Mind",
+    "dek": "Evolution, neurons and the problem of experience.",
+    "sections": [
+     {"id": "evolution", "title": "Evolution and development", "from": ["m2:life.evolution", "exp:08-evolution", "atlas:sc-7-1", "m1:07-01"]},
+     {"id": "neurons", "title": "The neuron and its code", "from": ["m2:life.neurons", "exp:08-neuro"]},
+     {"id": "brain", "title": "Theories of the brain", "from": ["m2:life.brain-theory", "atlas:sc-7-2", "m1:07-02"]},
+     {"id": "mind", "title": "Mind and consciousness", "from": ["m2:life.mind", "exp:08-cognition"]}
+    ]},
+   {"id": "embodiment", "title": "Neural Signals, BCI and Embodiment",
+    "dek": "Listening to brains and closing the loop with bodies.",
+    "sections": [
+     {"id": "eeg", "title": "Listening through the skull", "from": ["m2:observation.eeg", "core:sc-neural"]},
+     {"id": "decoding", "title": "Decoding the brain", "from": ["m2:learning.decoding", "exp:10-bci"]},
+     {"id": "bodies", "title": "Bodies in the world", "from": ["m2:action.bodies", "m1:09-02"]}
+    ]}
+  ]},
+  {"title": "Building and Synthesis", "chapters": [
+   {"id": "craft", "title": "Craft: Design, Failure and Invention",
+    "dek": "How systems are built, how they fail, and how ideas are found.",
+    "sections": [
+     {"id": "design", "title": "Designing systems", "from": ["m2:craft.design", "atlas:sc-8-3"]},
+     {"id": "failure", "title": "How systems fail", "from": ["m2:craft.failure", "atlas:sc-8-2"]},
+     {"id": "invention", "title": "Impossibility and invention", "from": ["exp:12-impossibility"]},
+     {"id": "history", "title": "Lessons from the history of AI", "from": ["m2:craft.history"]}
+    ]},
+   {"id": "visualization", "title": "Visualisation of Living Graphs",
+    "dek": "Drawing a graph that never stops changing, honestly.",
+    "sections": [
+     {"id": "rendering", "title": "Rendering", "from": ["field:stage-24", "begins:s24a", "field:s24-rendering"]},
+     {"id": "layout", "title": "Layout", "from": ["begins:s24b", "field:s24-layout"]},
+     {"id": "scale", "title": "Scale", "from": ["field:s24-scale"]},
+     {"id": "honesty", "title": "Semantic honesty", "from": ["field:s24-semantic-honesty"]}
+    ]},
+   {"id": "agents", "title": "Agent Harnesses, Specification and Audit",
+    "dek": "Delegating work to agents without losing authority.",
+    "sections": [
+     {"id": "roles", "title": "Roles and architecture", "from": ["field:stage-25", "begins:s25a", "field:s25-roles"]},
+     {"id": "boundaries", "title": "Tool and execution boundaries", "from": ["field:s25-tool-and-execution-boundaries"]},
+     {"id": "audit", "title": "Reproducibility, audit and authority", "from": ["begins:s25b", "field:s25-reproducibility-and-authority"]}
+    ]},
+   {"id": "coherency", "title": "Coherency and the Graph-Native OS",
+    "dek": "Where every thread of the atlas meets.",
+    "sections": [
+     {"id": "invariants", "title": "Core invariants", "from": ["field:stage-26", "begins:s26a", "field:s26-core-invariants"]},
+     {"id": "core", "title": "User-space temporal core", "from": ["begins:s26b", "field:s26-user-space-temporal-core"]},
+     {"id": "observation", "title": "Linux observation layer", "from": ["field:s26-linux-observation-layer"]},
+     {"id": "ladder", "title": "Integration ladder", "from": ["field:s26-integration-ladder"]},
+     {"id": "constraints", "title": "Kernel constraints", "from": ["field:s26-kernel-constraints"]}
+    ]},
+   {"id": "further", "title": "Further Reading",
+    "dek": "Research branches to enter once their prerequisites mean something.",
+    "sections": [
+     {"id": "archive", "title": "The outer archive", "from": ["field:archive"]},
+     {"id": "shelf", "title": "From the shelves", "from": ["loose:begins", "loose:m1"]}
+    ]}
+  ]}
+ ],
+ "keep_apart": ["Observation", "Invariant", "Symbol", "Log", "Calibration"],
+ "move": {
+  "m2:Sets, relations and functions": "logic/sets",
+  "m2:Equivalence, identity and the quotient": "logic/sets",
+  "atlas:Category Theory as Structural Blueprint": "logic/categories",
+  "begins:Categories and functors": "logic/categories",
+  "begins:Monads and effects": "logic/categories",
+  "begins:Types as propositions": "formal/types",
+  "atlas:Monoids, Groups & Algebraic Invariants": "algebra/symmetry",
+  "core:Symmetry and Invariance": "algebra/symmetry",
+  "exp:Symmetry and Group Theory": "algebra/symmetry",
+  "atlas:Symmetry, Lie Groups & Equivariance": "algebra/symmetry",
+  "atlas:Game Theory, Mechanism Design & Multi-Agent Equilibrium": "control/games",
+  "m2:The graph Laplacian and spectral graph theory": "graphs/spectral",
+  "m2:Random walks and diffusion on graphs": "graphs/spectral",
+  "atlas:Random Graphs, Percolation & Phase Transitions": "graphs/networks",
+  "exp:Graph Theory and Network Science": "graphs/networks",
+  "core:Emergence": "dynamics/emergence",
+  "atlas:Emergence, Reductionism & Computational Irreducibility": "dynamics/emergence",
+  "atlas:Fourier, Wavelets & Time-Frequency Uncertainty": "information/spectra",
+  "atlas:Electrophysiology, Volume Conduction & The EEG Inverse Problem": "embodiment/eeg",
+  "m1:Information and compression": "information/measure",
+  "exp:Stochastic Processes": "probability/processes",
+  "atlas:Stochastic Processes, Fokker-Planck & Langevin Dynamics": "probability/processes",
+  "atlas:Compressed Sensing & Sparse Recovery": "observation/recovery",
+  "atlas:Non-Stationarity, Covariate Shift & Distribution Drift": "learning/theory",
+  "m1:Signals and measurement": "observation/measurement",
+  "begins:Belief state and filtering": "probability/tracking",
+  "begins:Kalman filtering": "probability/tracking",
+  "m2:Bitemporal modelling": "time/dimensions",
+  "m2:Allen's interval algebra": "time/intervals",
+  "m1:Distribution and consistency": "distributed/consistency",
+  "atlas:Provenance, Bitemporal Modeling & Epistemic Lineage": "knowledge/provenance",
+  "atlas:Philosophy of Science, Falsification & Underdetermination": "method/science",
+  "atlas:Strong Inference, Model Criticism & Scientific Craft": "method/science",
+  "exp:Reasoning and Inference": "representation/query",
+  "exp:Provenance and Evidence": "knowledge/provenance",
+  "m2:Datalog and recursive queries": "representation/query",
+  "begins:Knowledge graph embeddings": "representation/inductive",
+  "atlas:Computational Complexity & Tractability Boundaries": "computation/complexity",
+  "begins:P, NP and tractability": "computation/complexity",
+  "begins:Kolmogorov complexity": "information/coding",
+  "exp:Distributed Algorithms": "distributed/agreement",
+  "exp:CAP, Consistency and Clocks": "distributed/consistency",
+  "exp:Concurrency, Deadlock and Invariants": "concurrency/failures",
+  "atlas:Logical Time, Causality & Distributed Snapshots": "distributed/time",
+  "atlas:Consensus, Network Partitions & FLP Impossibility": "distributed/agreement",
+  "core:Control and Regulation": "control/cybernetics",
+  "atlas:Cybernetics, Requisite Variety & The Good Regulator Theorem": "control/cybernetics",
+  "begins:Digital twin": "control/twin",
+  "begins:POMDPs": "control/pomdp",
+  "atlas:Sequential Decision-Making, Bandits & POMDPs": "control/pomdp",
+  "exp:Exploration and Exploitation": "control/pomdp",
+  "atlas:Potential Outcomes, Confounding & Quasi-Experiments": "causality/languages",
+  "atlas:Causal Discovery & Fundamental Non-Identifiability": "causality/discovery",
+  "exp:Causal Identification and Do-Calculus": "causality/structural",
+  "atlas:Robotics Perception, Factor Graphs & SLAM": "embodiment/bodies",
+  "atlas:Embodied Control, Control Barrier Functions & Sim-to-Real": "embodiment/bodies",
+  "exp:Robotics Perception and Control": "embodiment/bodies",
+  "atlas:Non-Invasive BCI & Riemannian EEG Decoding": "embodiment/decoding",
+  "core:Identifiability in Neural Decoding": "embodiment/decoding",
+  "m2:Hybrid systems: when flows meet jumps": "dynamics/hybrid",
+  "atlas:Landauer's Principle & The Physics of Computation": "physics/information",
+  "m1:Logic and defeasible evidence": "knowledge/change",
+  "begins:Monolithic kernel and modules": "linux/build",
+  "begins:CPU scheduling in Linux": "linux/processes",
+  "begins:Namespaces and cgroups": "linux/objects",
+  "begins:Interrupts and softirqs": "linux/context",
+  "begins:B-trees and page-oriented indexes": "storage/physical",
+  "begins:Write-ahead logging": "storage/recovery",
+  "begins:ARIES recovery": "storage/recovery",
+  "begins:Caches and the memory hierarchy": "digital/memory",
+  "begins:Virtual memory": "digital/memory",
+  "begins:TLB and address translation": "digital/memory",
+  "begins:NUMA and memory locality": "digital/memory",
+  "begins:IPC, pipes and shared memory": "os/execution",
+  "begins:Signals and asynchronous events": "os/execution",
+  "begins:KASAN, KCSAN and sanitizers": "kernel-dev/dynamic",
+  "begins:ftrace and perf": "kernel-dev/observability",
+  "begins:Hoare logic": "formal/reasoning",
+  "begins:Separation logic": "formal/reasoning",
+  "begins:Abstract interpretation in practice": "formal/reasoning"
+ },
+ "same": [
+  ["Epistemic and modal logic", "Modal, Temporal & Epistemic Logic"],
+  ["Partial orders and lattices", "Partial Orders, Lattices & Galois Connections"],
+  ["Galois connections: abstraction made precise", "Galois connections"],
+  ["Category Theory", "Category Theory as Structural Blueprint"],
+  ["Eigenvectors and spectral decomposition", "Eigenvalues and Spectral Decomposition"],
+  ["Lie groups: continuous symmetry", "Symmetry, Lie Groups & Equivariance"],
+  ["Manifolds, metrics and curvature", "Manifolds, Curvature & Information Geometry"],
+  ["The graph Laplacian and spectral graph theory", "Spectral Graph Theory & Diffusion", "Spectral graph theory"],
+  ["Mutual information", "Mutual Information and Divergence"],
+  ["Minimum description length", "Compression and Minimum Description Length"],
+  ["Fourier, Wavelets & Time-Frequency Uncertainty", "Wavelets and Time-Frequency"],
+  ["Measurement theory and scales", "Measurement Theory, Scales & Metrology"],
+  ["Markov chains and stochastic processes", "Stochastic Processes"],
+  ["Imprecise probability and Dempster–Shafer", "Imprecise Probability, Dempster-Shafer & Credal Sets"],
+  ["Provenance: why, where, how", "Why, where and how provenance", "Why- and how-provenance"],
+  ["Datalog and recursive queries", "Datalog and recursive rules"],
+  ["Turing machines and the Church–Turing thesis", "Turing Machines and Computability"],
+  ["The halting problem and Rice's theorem", "Halting Problem and Undecidability", "Halting problem"],
+  ["Complexity classes and P versus NP", "Complexity Classes: P, NP and Beyond", "P, NP and tractability"],
+  ["Invariants, safety and liveness", "Invariants, Safety, Liveness & Abstract Interpretation"],
+  ["Hoare logic and program proof", "Hoare logic"],
+  ["Read-copy-update (RCU)", "Read-copy-update"],
+  ["Stable UAPI design", "UAPI design"],
+  ["Least privilege", "Principle of least privilege"],
+  ["Allen's interval algebra", "Allen interval relations"],
+  ["Near-memory processing", "Near-memory and processing-in-memory"],
+  ["Vertex-centric processing", "Vertex-centric programming"],
+  ["Bifurcations", "Bifurcations, Hysteresis & Tipping Points", "Bifurcations and Tipping Points"],
+  ["Hamiltonian mechanics and Liouville's theorem", "Hamiltonian Mechanics"],
+  ["Statistical Mechanics, Entropy & Maximum Entropy", "Statistical Mechanics"],
+  ["Free energy and the Boltzmann distribution", "Free Energy and Equilibrium"],
+  ["Optimal control and LQR", "Optimal Control, LQR & Hamilton-Jacobi-Bellman"],
+  ["Observability and Controllability", "Controllability and observability"],
+  ["Bandits and the exploration–exploitation trade-off", "Exploration and Exploitation"],
+  ["Intervention and the do-operator", "Interventions and do-calculus"],
+  ["Structural causal models", "Structural Causal Models, d-Separation & Do-Calculus"],
+  ["PAC learning and VC dimension", "Generalisation and PAC Learning"],
+  ["The geometric deep learning blueprint", "Geometric Deep Learning and Equivariance"],
+  ["Neural coding", "Neural Coding and Population Codes"],
+  ["The free energy principle", "Predictive Processing & The Free Energy Principle"],
+  ["The hard problem", "Consciousness and the Hard Problem"],
+  ["Normal accidents and tight coupling", "Normal Accidents, Tight Coupling & Drift into Failure"],
+  ["Convexity and duality", "Convexity, Lagrange Duality & Variational Principles", "Optimisation and Convexity"]
+ ],
+ "skip": ["field:practice-*", "field:start", "field:dependencies", "field:mapping", "field:tests", "field:lineage"]
+}

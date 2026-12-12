@@ -1,0 +1,20 @@
+calibration	probability/calibration, knowledge/calibration, control/calibration
+interrupt	digital/interrupts, os/interrupts, linux/interrupts
+observation	method/observation, time/observation
+proposition and predicate	method/propositions-and-predicates, logic/propositions-and-predicates
+invariant	method/invariant, dynamics/invariants
+kleene algebra	algebra/kleene-algebra, computation/kleene-algebra
+regular path querie	representation/regular-path-queries, computation/regular-path-queries
+symbol	computation/symbol, c/symbols
+trusted computing base	formal/trusted-computing-base, security/trusted-computing-base
+calling convention	digital/calling-conventions, c/calling-convention
+exception	digital/exceptions, os/exceptions
+virtual memory	digital/virtual-memory, os/virtual-memory
+numa	digital/numa, linux/numa
+page table	os/page-tables, linux/page-tables
+page fault	os/page-faults, linux/page-faults
+exokernel	os/exokernels, security/exokernel
+unikernel	os/unikernels, security/unikernels
+ebpf	linux/ebpf, kernel-dev/ebpf
+tracepoint	kernel-dev/tracepoints, coherency/tracepoints
+log	storage/the-log, agents/logs

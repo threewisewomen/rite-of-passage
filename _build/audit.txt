@@ -1,0 +1,45 @@
+source concepts: 1651  -> merged concepts: 1381  (all mapped: True)
+distinct links in sources: 1078  placed in encyclopedia: 1078  missing: 0
+raw URL strings found in source files but not placed (prose mentions, not links): 4
+  eeglab.ucsd.edu/wiki/Makoto
+  informit.com/articles/article.aspx?p=1941206&amp%3BseqNum=4
+  merl.com
+  worrydream.com/refs/Lockhart_2002_-_A_Mathematician
+pathways: 49  unresolved steps: 0
+chapters: 36  sections: 151
+  method             53 concepts    62 links
+  logic              45 concepts    58 links
+  algebra            32 concepts    40 links
+  analysis           12 concepts    34 links
+  graphs             44 concepts    41 links
+  information        23 concepts    41 links
+  observation        19 concepts    30 links
+  probability        44 concepts    78 links
+  knowledge          52 concepts    57 links
+  representation     39 concepts    51 links
+  computation        56 concepts    54 links
+  algorithms         38 concepts    21 links
+  formal             39 concepts    50 links
+  digital            77 concepts    45 links
+  c                  43 concepts    28 links
+  os                 47 concepts    30 links
+  concurrency        37 concepts    35 links
+  linux              56 concepts    43 links
+  kernel-dev         50 concepts    42 links
+  security           37 concepts    37 links
+  storage            40 concepts    38 links
+  time               85 concepts    52 links
+  distributed        32 concepts    57 links
+  graph-systems      41 concepts    35 links
+  dynamics           28 concepts    45 links
+  physics            19 concepts    36 links
+  control            58 concepts    75 links
+  causality          24 concepts    39 links
+  learning           26 concepts    53 links
+  life               25 concepts    48 links
+  embodiment         19 concepts    38 links
+  craft              14 concepts    30 links
+  visualization      29 concepts    18 links
+  agents             36 concepts    22 links
+  coherency          62 concepts    50 links
+  further             0 concepts    99 links
